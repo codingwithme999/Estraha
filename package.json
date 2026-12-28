@@ -1,0 +1,2 @@
+{ "name": "estraha", "version": "0.1.0", "main": "main.js", "private": true,
+  "scripts": { "start": "electron ." }, "devDependencies": { "electron": "45.8.2" } }
